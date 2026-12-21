@@ -16,7 +16,7 @@ SUPPORTED_PROTOCOLS = (
     "media-worker/1.3",
     "media-worker/1.4",
 )
-WORKER_VERSION = "1.1.0"
+WORKER_VERSION = "1.1.1"
 TASKS = ("text-to-image", "image-to-image", "upscale", "image-to-video", "text-to-audio", "inpaint", "image-transform")
 # The minor that introduced each task; a lower-minor request naming it is `unsupported`.
 TASK_SINCE = {

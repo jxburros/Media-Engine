@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 — 2026-12-20
+
+Document backend parity, media conditioning, live audio and reproducibility checks.
+
 ## 1.1.0 — 2026-11-04
 
 Container builds pin pip 25.2 and use bounded resumable downloads for large CUDA
